@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .knock-card {
+    @apply bg-white rounded-2xl border border-violet-100 shadow-sm;
+  }
+
+  .knock-title {
+    @apply text-lg font-bold text-slate-900;
+  }
+
+  .knock-subtitle {
+    @apply text-sm font-medium text-slate-500;
+  }
+}
